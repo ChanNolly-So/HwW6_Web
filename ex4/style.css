@@ -1,0 +1,25 @@
+.small {
+  display: none;
+  background-color: red;
+  padding: 10px;
+  color: white;
+  text-align: center;
+}
+
+.big {
+  display: block;
+  background-color: green;
+  padding: 10px;
+  color: white;
+  text-align: center;
+}
+
+@media only screen and (max-width: 600px) {
+  .small {
+    display: block;
+  }
+
+  .big {
+    display: none;
+  }
+}

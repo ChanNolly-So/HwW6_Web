@@ -1,0 +1,8 @@
+.wrapper {
+  background: green;
+  color: white;
+  padding: 20px;
+  width: clamp(300px, 100%, 800px);
+  height: clamp(200px, 50vh, 500px);
+  margin: auto;
+}
